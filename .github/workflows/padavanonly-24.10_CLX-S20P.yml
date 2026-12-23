@@ -20,7 +20,7 @@ on:
         default: '192.168.6.1'
       Default_Theme:
         description: 'Manually Set Default Theme'
-        required: true
+        required: false
         default: 'fluent'
       EEPROM:
         description: 'Use xdr6078 eeprom'
