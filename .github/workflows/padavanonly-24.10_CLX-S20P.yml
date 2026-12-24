@@ -21,7 +21,7 @@ on:
       Default_Theme:
         description: 'Manually Set Default Theme'
         required: false
-        default: 'fluent'
+        default: 'bootstrap'
       EEPROM:
         description: 'Use xdr6078 eeprom'
         required: true
