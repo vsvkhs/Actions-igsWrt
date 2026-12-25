@@ -262,6 +262,6 @@ CONFIG_PACKAGE_luci-app-dockerman=y
 </details>
 
 ---
-### 感谢P3TERX的Actions-OpenWrt&lgs2007m
+### 感谢P3TERX的Actions-OpenWrt和lgs2007m
 - [P3TERX](https://github.com/P3TERX/Actions-OpenWrt)
 [Read the details in my blog (in Chinese) | 中文教程](https://p3terx.com/archives/build-openwrt-with-github-actions.html)
